@@ -39,8 +39,7 @@ requirements:
     - pillow-heif >=1.7.0
     - pluggy >=1
     - pydantic >=2.14
-    # upstream requires >=5.15.0, not on conda-forge yet; raise once it is
-    - pypdfium2 >=5.0.0
+    - pypdfium2 >=5.15.0
     - rich >=13
     - typing_extensions >=4.12
     - uharfbuzz >=0.53.2
