@@ -3,13 +3,15 @@ About ocrmypdf-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/ocrmypdf-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/jbarlow83/OCRmyPDF
+Home: https://github.com/ocrmypdf/OCRmyPDF
 
 Package license: MPL-2.0
 
 Summary: OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched
 
 Development: https://github.com/ocrmypdf/OCRmyPDF
+
+Documentation: https://ocrmypdf.readthedocs.io/
 
 Current build status
 ====================
